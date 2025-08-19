@@ -84,3 +84,7 @@ Looks great. Let's run it on the rest of the files.
     done
 
 
+### Dada2 processing for ASVs
+
+    # unzip files 
+    (cutadaptenv) AKCJM140-DB23:trimmed diana.baetscher$ pigz -d *.gz
