@@ -7,12 +7,12 @@
 Primer sequences for cutadapt:
 
     Ppho_Con1F-smRNA | CGACAGGTTCAGAGTTCTACAGTCCGACGATCTACTCCTTGAAAAAGCCCATTGTA
-
     Ppho_Con7R-rd2 | GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCTATGGTCCTGAAGTAAGAACCAGATG
 
+    # and the sequences without the Illumina primers
+    Ppho_Con1F - TACTCCTTGAAAAAGCCCATTGTA
+    Ppho_Con7R - ATGGTCCTGAAGTAAGAACCAGATG
 
-TACTCCTTGAAAAAGCCCATTGTA
-ATGGTCCTGAAGTAAGAACCAGATG
 
     # Test on one file:
     (cutadaptenv) AKCJM140-DB23:rawdata diana.baetscher$ cutadapt -g TACTCCTTGAAAAAGCCCATTGTA -G ATGGTCCTGAAGTAAGAACCAGATG -o ../trimmed/AukeBayTest1_S193_R1_trimmed.fastq.gz -p ../trimmed/AukeBayTest1_S193_R2_trimmed.fastq.gz AukeBayTest1_S193_L001_R1_001.fastq.gz AukeBayTest1_S193_L001_R2_001.fastq.gz
